@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Макраме на заказ — панно и декор для дома</title>
+  <meta name="description" content="Панно и декор из макраме ручной работы на заказ. Смотрите работы, выбирайте идею или пришлите свою.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%238a7a63' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M8 14h32M14 14l10 9 10-9M15 24v12M24 26v14M33 24v12'/%3E%3C/g%3E%3C/svg%3E">
+  <!-- TODO: заменить название/тексты/цены/фото на реальные -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Макраме на заказ — на главную">
+        <svg class="logo-mark" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="24" cy="7" r="3.5"></circle>
+          <path d="M8 15h32"></path>
+          <path d="M14 15l10 9 10-9"></path>
+          <g class="logo-fringe">
+            <path d="M15 23v13"></path>
+            <path d="M20 25v15"></path>
+            <path d="M24 26v16"></path>
+            <path d="M28 25v15"></path>
+            <path d="M33 23v13"></path>
+          </g>
+        </svg>
+        <span class="logo-text">Макраме<em>на заказ</em></span>
+      </a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#works">Работы</a>
+        <a href="#order-what">Что заказать</a>
+        <a href="#about">О мастере</a>
+        <a href="#how">Как заказать</a>
+        <a href="#prices">Цены</a>
+        <a href="#faq">Вопросы</a>
+        <a class="btn btn-small" href="https://t.me/macrame_master" target="_blank" rel="noopener">Telegram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Главный экран -->
+    <section class="hero">
+      <svg class="hero-thread" viewBox="0 0 1200 180" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20 130 C 260 30, 620 210, 920 70 S 1140 110, 1240 60"></path>
+      </svg>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Ручная работа · на заказ</p>
+          <h1>Макраме <span class="title-accent">на заказ</span></h1>
+          <p class="hero-text">Панно, сумки, кашпо и декор для дома — вручную, из натурального хлопкового шнура. Выберите готовую идею из галереи или придумайте свою.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#works">Смотреть работы</a>
+            <a class="btn btn-text" href="https://t.me/macrame_master" target="_blank" rel="noopener">Заказать в Telegram →</a>
+          </div>
+          <ul class="ticks hero-points">
+            <li>Любой размер и цвет шнура</li>
+            <li>Можно по вашему фото или эскизу</li>
+            <li>Присылаю фото процесса работы</li>
+          </ul>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-ring" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="ringPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"></path></defs>
+              <text><textPath href="#ringPath">МАКРАМЕ НА ЗАКАЗ • РУЧНАЯ РАБОТА • </textPath></text>
+            </svg>
+            <span class="hero-ring-dot"></span>
+          </div>
+          <figure class="hero-photo">
+            <img src="https://images.unsplash.com/photo-1632761644913-0da6105863cb?auto=format&fit=crop&w=1600&q=80" alt="Панно из макраме с ромбами крупным планом — фото-заглушка" loading="eager">
+            <figcaption>Фото — заглушка. Заменить на реальные работы.</figcaption>
+          </figure>
+          <span class="hero-badge badge-1">✦ Ручная работа</span>
+          <span class="hero-badge badge-2">Изделие по вашей идее</span>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Панно</span><span>Кашпо</span><span>Сумки</span><span>Брелоки</span><span>Украшения</span><span>Подхваты для штор</span><span>Декор для дома</span><span>По вашей идее</span>
+          <span>Панно</span><span>Кашпо</span><span>Сумки</span><span>Брелоки</span><span>Украшения</span><span>Подхваты для штор</span><span>Декор для дома</span><span>По вашей идее</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Галерея работ -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Галерея</p>
+          <h2>Работы</h2>
+          <p>Нажмите на фото, чтобы увеличить. Цены здесь и ниже — «от», точная зависит от размера и сложности.</p>
+        </div>
+        <div class="gallery">
+          <article class="card reveal">
+            <button class="card-photo" data-lightbox="https://images.unsplash.com/photo-1619808799783-db68de98fbe0?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Панно «Волна»">
+              <img src="https://images.unsplash.com/photo-1619808799783-db68de98fbe0?auto=format&fit=crop&w=1000&q=80" alt="Панно «Волна» из макраме крупным планом — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">Панно</span><h3>Панно «Волна»</h3><p>Хлопковый шнур, деревянная ветка.</p><p class="price">от 3 500 ₽</p></div>
+          </article>
+          <article class="card reveal">
+            <button class="card-photo" data-lightbox="https://images.unsplash.com/photo-1614516960150-3edb5b923887?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Панно в двух цветах">
+              <img src="https://images.unsplash.com/photo-1614516960150-3edb5b923887?auto=format&fit=crop&w=1000&q=80" alt="Панно из макраме в молочном и синем цветах крупным планом — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">Панно</span><h3>Панно в двух цветах</h3><p>Молочный и синий шнур, ветка дерева.</p><p class="price">от 5 000 ₽</p></div>
+          </article>
+          <article class="card reveal">
+            <button class="card-photo" data-lightbox="https://images.unsplash.com/photo-1608158680747-943c02770c5e?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Панно «Ромбы»">
+              <img src="https://images.unsplash.com/photo-1608158680747-943c02770c5e?auto=format&fit=crop&w=1000&q=80" alt="Узор панно из макраме «Ромбы» крупным планом во весь кадр — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">Панно</span><h3>Панно «Ромбы»</h3><p>Узор крупным планом: видно каждую петлю.</p><p class="price">от 6 000 ₽</p></div>
+          </article>
+          <article class="card reveal">
+            <button class="card-photo" data-lightbox="https://images.unsplash.com/photo-1604014056465-9e90a41e111c?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Декор для спальни">
+              <img src="https://images.unsplash.com/photo-1604014056465-9e90a41e111c?auto=format&fit=crop&w=1000&q=80" alt="Нежное панно из макраме для спальни — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">Спальня</span><h3>Декор для спальни</h3><p>Нежное панно над кроватью.</p><p class="price">от 4 000 ₽</p></div>
+          </article>
+          <article class="card reveal">
+            <button class="card-photo" data-lightbox="https://images.unsplash.com/photo-1633594308237-3dcfa56b4e69?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Кашпо для цветов">
+              <img src="https://images.unsplash.com/photo-1633594308237-3dcfa56b4e69?auto=format&fit=crop&w=1000&q=80" alt="Подвесное кашпо из макраме с цветком крупным планом — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">Кашпо</span><h3>Кашпо для цветов</h3><p>Подвесное кашпо по размеру горшка.</p><p class="price">от 1 500 ₽</p></div>
+          </article>
+          <article class="card reveal">
+            <button class="card-photo" data-lightbox="https://images.unsplash.com/photo-1715000103283-01ed4755483e?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Изделие по вашей идее">
+              <img src="https://images.unsplash.com/photo-1715000103283-01ed4755483e?auto=format&fit=crop&w=1000&q=80" alt="Плетение макраме крупным планом — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">По вашей идее</span><h3>Изделие по вашей идее</h3><p>Пришлите фото или опишите — обсудим.</p><p class="price">от 2 000 ₽</p></div>
+          </article>
+          <article class="card reveal">
+            <button class="card-photo" data-lightbox="https://images.unsplash.com/photo-1552335457-a3154a0beec3?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Яркое панно">
+              <img src="https://images.unsplash.com/photo-1552335457-a3154a0beec3?auto=format&fit=crop&w=1000&q=80" alt="Яркое панно из макраме с цветными нитями крупным планом — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">Панно</span><h3>Яркое панно</h3><p>Цветные нити и крупный центральный узел.</p><p class="price">от 4 500 ₽</p></div>
+          </article>
+          <article class="card reveal">
+            <button class="card-photo" data-lightbox="https://images.unsplash.com/photo-1715000114190-770cd512b9ce?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Панно «Шалфей»">
+              <img src="https://images.unsplash.com/photo-1715000114190-770cd512b9ce?auto=format&fit=crop&w=1000&q=80" alt="Панно из макраме в спокойном зелёном оттенке крупным планом — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">Панно</span><h3>Панно «Шалфей»</h3><p>Спокойный зелёный оттенок шнура.</p><p class="price">от 4 500 ₽</p></div>
+          </article>
+          <article class="card reveal">
+            <button class="card-photo" data-lightbox="https://images.unsplash.com/photo-1633438724843-489aae6314fb?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Сумка-шоппер">
+              <img src="https://images.unsplash.com/photo-1633438724843-489aae6314fb?auto=format&fit=crop&w=1000&q=80" alt="Сумка из макраме с деревянным кольцом крупным планом — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">Сумка</span><h3>Сумка-шоппер</h3><p>Летняя сумка-сетка с деревянным кольцом.</p><p class="price">от 2 500 ₽</p></div>
+          </article>
+          <article class="card reveal">
+            <button class="card-photo card-photo--left" data-lightbox="https://images.unsplash.com/photo-1590494070789-bbacc143a29e?auto=format&fit=crop&w=1600&q=80" aria-label="Увеличить фото: Панно «Солнечное»">
+              <img src="https://images.unsplash.com/photo-1590494070789-bbacc143a29e?auto=format&fit=crop&w=1000&q=80" alt="Панно из макраме солнечного цвета на деревянной палке — фото-заглушка" loading="lazy">
+            </button>
+            <div class="card-body"><span class="tag">Панно</span><h3>Панно «Солнечное»</h3><p>Тёплый шнур на деревянной палке.</p><p class="price">от 5 500 ₽</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Что можно заказать -->
+    <section class="section section-alt" id="order-what">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Возможности</p><h2>Что можно заказать</h2></div>
+        <div class="features">
+          <article class="feature reveal"><h3>Панно</h3><p>На стену в гостиную, спальню или детскую. Любой размер, цвет шнура можно обсудить.</p></article>
+          <article class="feature reveal"><h3>Декор для дома</h3><p>Подвесы, кашпо для цветов, гирлянды и другие мелочи, которые делают дом уютнее.</p></article>
+          <article class="feature reveal"><h3>По вашей идее</h3><p>Есть своя задумка? Пришлите фото, картинку или просто опишите словами — сделаем похожее.</p></article>
+          <article class="feature reveal"><h3>Сумки и брелоки</h3><p>Шопперы, сумки-сетки, брелоки и подвески для ключей и рюкзака.</p></article>
+          <article class="feature reveal"><h3>Украшения</h3><p>Серьги, браслеты и подвески — лёгкие, из натурального шнура.</p></article>
+          <article class="feature reveal"><h3>Подхваты для штор</h3><p>Мягкие подхваты и декор для окон в цвет комнаты.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- О мастере -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <figure class="about-photo">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1000&q=80" alt="Мастер за работой — фото-заглушка" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1000&q=80'">
+          <figcaption>Фото — заглушка.</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">О мастере</p>
+          <h2>Привет! Я делаю макраме вручную</h2>
+          <!-- TODO: имя и текст от мастера -->
+          <p>Меня зовут [Имя]. Я плету панно и декор из хлопкового шнура — каждое изделие делается в единственном экземпляре, под ваш дом и ваш вкус.</p>
+          <p>Работаю спокойно и аккуратно: сначала обсуждаем идею и размер, потом плету и присылаю фото процесса. Если что-то не понравится на этапе обсуждения — поправим до начала работы.</p>
+          <ul class="ticks">
+            <li>Натуральный хлопковый шнур</li>
+            <li>Любой размер под вашу стену</li>
+            <li>Можно по вашему фото или эскизу</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как заказать -->
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Заказ</p><h2>Как заказать</h2></div>
+        <ol class="steps">
+          <li><span>01</span><h3>Напишите в Telegram</h3><p>Пришлите фото работы с сайта или свою идею, размеры и, если есть, фото места, куда встанет изделие.</p></li>
+          <li><span>02</span><h3>Обсудим и посчитаем</h3><p>Уточним размер, цвет и сроки, назовём точную цену «под вас».</p></li>
+          <li><span>03</span><h3>Плету и присылаю фото</h3><p>Делаю изделие руками и отправляю фото процесса — вы видите, что получается.</p></li>
+          <li><span>04</span><h3>Доставка</h3><p>Упаковываю и отправляю удобным способом. Детали доставки обсудим в переписке.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Цены -->
+    <section class="section" id="prices">
+      <div class="container narrow">
+        <div class="section-head reveal"><p class="eyebrow">Цены</p><h2>Цены «от»</h2><p>Точная цена зависит от размера и сложности. Ниже — ориентиры, финальную назову после обсуждения.</p></div>
+        <ul class="price-list">
+          <li><span>Кашпо для цветов</span><strong>от 1 500 ₽</strong></li>
+          <li><span>Небольшое панно (до 50 см)</span><strong>от 2 500 ₽</strong></li>
+          <li><span>Панно среднее (50–90 см)</span><strong>от 4 000 ₽</strong></li>
+          <li><span>Панно большое (от 90 см)</span><strong>от 6 000 ₽</strong></li>
+          <li><span>Изделие по вашей идее</span><strong>от 2 000 ₽</strong></li>
+        </ul>
+        <p class="note">Это цены-заглушки на первое время — позже заменим на реальные.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container narrow">
+        <div class="section-head reveal"><p class="eyebrow">Вопросы</p><h2>Частые вопросы</h2></div>
+        <details><summary>Сколько делается изделие?</summary><p>Обычно от нескольких дней до недели — зависит от размера. Точный срок скажу после обсуждения идеи.</p></details>
+        <details><summary>Можно ли сделать по моему фото?</summary><p>Да. Пришлите фото или картинку в Telegram — обсудим, что получится повторить и как изменить под вас.</p></details>
+        <details><summary>Какого цвета шнур?</summary><p>Базовые цвета — молочный, бежевый и белый. Другие оттенки можно обсудить в переписке.</p></details>
+        <details><summary>Как ухаживать за изделием?</summary><p>Аккуратно расчёсывать бахрому мягкой щёткой. Не мочить сильно и не тянуть — это ручная работа.</p></details>
+        <details><summary>Как договориться о доставке?</summary><p>Напишите в Telegram, обсудим удобный вариант для вашего города.</p></details>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section contacts" id="contacts">
+      <div class="container narrow center">
+        <p class="eyebrow">Контакты</p>
+        <h2>Понравилась работа?</h2>
+        <p>Напишите мастеру в Telegram — обсудим идею, размер и цену. Это самый быстрый способ.</p>
+        <!-- TODO: заменить ссылку на настоящий Telegram мастера -->
+        <a class="btn btn-large" href="https://t.me/macrame_master" target="_blank" rel="noopener">Написать в Telegram</a>
+        <p class="note">Ссылка пока стоит заглушка: t.me/macrame_master</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Макраме на заказ</span>
+      <span>Ручная работа · Москва</span>
+      <a href="https://t.me/macrame_master" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Фото увеличено">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <img id="lightboxImg" src="" alt="Увеличенное фото работы">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
