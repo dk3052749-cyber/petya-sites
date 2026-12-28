@@ -161,7 +161,7 @@
   summary{font-size:18px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
   summary::-webkit-details-marker{display:none}
   summary .plus{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid #d9d9e2;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:400;color:#111;transition:transform .25s ease}
-  details[open ] summary .plus{background:#111;color:#fff;border-color:#111}
+  details[open ] summary .plus{background:#111;color:#fff;border-color:#111;transform:rotate(180deg)}
   details p{color:var(--darkmuted);margin-top:12px;max-width:680px;font-size:16px}
 
   /* CTA */
@@ -410,19 +410,19 @@
     <p class="sub reveal">Коротко о том, о чём спрашивают перед первым заказом.</p>
     <div class="faq">
       <details class="reveal">
-        <summary>Сколько это стоит?<span class="plus">✓</span></summary>
+        <summary>Сколько это стоит?<span class="plus">∨</span></summary>
         <p>Цена зависит от задачи: объём сайта, нужен ли бот, сколько экранов. Обсуждаем до старта, фиксируем сумму заранее — по ходу работы она не растёт.</p>
       </details>
       <details class="reveal">
-        <summary>Что нужно от меня для старта?<span class="plus">✓</span></summary>
+        <summary>Что нужно от меня для старта?<span class="plus">∨</span></summary>
         <p>Пара предложений о вашей работе и любые фото, что есть под рукой. Остальное предложу сам и покажу на первой версии.</p>
       </details>
       <details class="reveal">
-        <summary>А если мне не понравится?<span class="plus">✓</span></summary>
+        <summary>А если мне не понравится?<span class="plus">∨</span></summary>
         <p>Сначала делаю первую версию и показываю её вам. Правки включены в работу — двигаем дизайн и тексты, пока не скажете «отлично».</p>
       </details>
       <details class="reveal">
-        <summary>Сайт будет открываться с телефона?<span class="plus">✓</span></summary>
+        <summary>Сайт будет открываться с телефона?<span class="plus">∨</span></summary>
         <p>Да, все страницы адаптивные: удобно смотрятся и на компьютере, и на телефоне, откуда приходит большинство клиентов.</p>
       </details>
     </div>
